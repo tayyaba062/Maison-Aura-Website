@@ -1,13 +1,13 @@
 # Maison-Aura-Website
-An Interior design website made using HTML and CSS.
-## Technologies used
--HTML
--CSS
 
+## Project Description
+An interior design website made using HTML and CSS.
 
+## Technologies Used
+- HTML
+- CSS
 
-##Group members
-Tayyaba(26F-0662)
-Mahnoor(26F-0656)
-Muhammad Bilal(26F-0747)
-
+## Group Members
+1. Tayyaba (26F-0662)
+2. Mahnoor (26F-0656)
+3. Muhammad Bilal (26F-0747)
