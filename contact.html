@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Maison Aura</title>
+    <link rel="stylesheet" href="group.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <svg class="logo-icon" viewBox="0 0 60 60">
+                <path d="M8 48 V20 L30 5 L52 20 V48"
+                      fill="none" stroke="#B69A72" stroke-width="2.5"/>
+                <path d="M18 48 V29 L30 38 L42 29 V48"
+                      fill="none" stroke="#3B342D" stroke-width="2.5"/>
+            </svg>
+
+            <div class="logo-text">
+                <h2>MAISON AURA</h2>
+                <p>INTERIOR DESIGN STUDIO</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+        <a href="#message" class="contact">Get In Touch</a>
+    </header>
+
+    <main class="contact-main">
+
+        <!-- Hero Section -->
+        <section class="contact-hero">
+
+            <div class="contact-hero-text">
+                <p class="eyebrow">LET'S CONNECT</p>
+
+                <h1>Let's Make Your
+                    <span>Space Feel Like Home.</span>
+                </h1>
+
+                <p>
+                    Every beautiful space begins with an idea.
+                    Tell us what you have in mind, and let's create
+                    something meaningful together.
+                </p>
+
+                <a href="#message" class="start-button">
+                    Start Your Project
+                </a>
+            </div>
+
+
+        </section>
+
+        <!-- Contact Information -->
+        <section class="contact-info">
+
+            <div class="info-card">
+                <span class="info-icon">✉</span>
+                <h3>Email Us</h3>
+                <p>hello@maisonaura.com</p>
+            </div>
+
+            <div class="info-card">
+                <span class="info-icon">☎</span>
+                <h3>Call Us</h3>
+                <p>+92 300 123 4567</p>
+            </div>
+
+            <div class="info-card">
+                <span class="info-icon">⌖</span>
+                <h3>Our Studio</h3>
+                <p>Faisalabad, Pakistan</p>
+            </div>
+
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-section" id="message">
+
+            <div class="contact-details">
+
+                <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+
+                <h2>Tell Us About Your Project</h2>
+
+                <p>
+                    Whether you are planning a complete home makeover
+                    or simply refreshing one room, we are here to help
+                    bring your ideas to life.
+                </p>
+
+                <div class="contact-message">
+                    <h3>Every space tells a story.</h3>
+                    <p>
+                        Let's make yours beautiful, meaningful
+                        and timeless.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="contact-form-box">
+
+                <h2>Start a Conversation</h2>
+
+                <form action="#" method="post">
+
+                    <div class="input-row">
+
+                        <div class="field">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name"
+                                   name="name"
+                                   placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email"
+                                   name="email"
+                                   placeholder="Enter your email" required>
+                        </div>
+
+                    </div>
+
+                    <div class="field">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone"
+                               name="phone"
+                               placeholder="Enter your phone number">
+                    </div>
+
+                    <div class="field">
+                        <label for="project">What type of space are you planning?</label>
+
+                        <select id="project" name="project" required>
+                            <option value="">Choose your project type</option>
+                            <option>Living Room</option>
+                            <option>Bedroom</option>
+                            <option>Full Home</option>
+                            <option>Office</option>
+                            <option>Kitchen</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="budget">Preferred Project Budget</label>
+
+                        <select id="budget" name="budget">
+                            <option value="">Select your budget range</option>
+                            <option>Small Project</option>
+                            <option>Medium Project</option>
+                            <option>Large Project</option>
+                            <option>Not Decided Yet</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>Preferred Consultation</label>
+
+                        <div class="radio-options">
+
+                            <label>
+                                <input type="radio" name="consultation"
+                                       value="Online Meeting">
+                                Online Meeting
+                            </label>
+
+                            <label>
+                                <input type="radio" name="consultation"
+                                       value="Phone Call">
+                                Phone Call
+                            </label>
+
+                            <label>
+                                <input type="radio" name="consultation"
+                                       value="In-Person">
+                                In-Person
+                            </label>
+
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="message">Tell Us More About Your Ideas</label>
+
+                        <textarea id="message" name="message"
+                                  rows="4"
+                                  placeholder="Describe your vision or requirements..."></textarea>
+                    </div>
+
+                    <button type="submit">Send Your Message</button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- Closing Message -->
+        <section class="closing-message">
+            <p class="eyebrow">MAISON AURA</p>
+            <h2>Good Design Begins With a Conversation.</h2>
+            <p>We look forward to creating something beautiful with you.</p>
+        </section>
+
+    </main>
+</body>
+</html>

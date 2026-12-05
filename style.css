@@ -1,0 +1,313 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F0E8;
+    color: #3B342D;
+    font-family: Georgia, serif;
+}
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+    border-bottom: 1px solid #D8C8B5;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+}
+
+.logo h2 {
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: #3B342D;
+}
+
+.logo p {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #B69A72;
+    margin-top: 5px;
+}
+
+/* Navigation Buttons */
+nav a {
+    color: #3B342D;
+    text-decoration: none;
+    margin: 0 5px;
+    padding: 10px 16px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #da7817;
+    color: #F5F0E8;
+}
+
+/* Active Home Button */
+nav a[href="index.html"] {
+    background-color: #B69A72;
+    color: #F5F0E8;
+}
+
+/* Contact Button */
+.contact {
+    background-color: #B69A72;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact:hover {
+    background-color: #da7817;
+    color: white;
+}
+
+header button,
+.hero-content button {
+    background: #382417;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 35px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+    width: 100%;
+    min-height: 390px;
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    background: #f6e9dc;
+}
+
+.hero-content {
+    padding: 45px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-content p:first-child {
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-content p:nth-of-type(2) {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-content button {
+    width: fit-content;
+    padding: 15px 28px;
+}
+
+.hero-content button:hover {
+    background: #9b7047;
+}
+
+.hero-image {
+    width: 100%;
+    height: 390px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* SERVICES SECTION */
+
+.services {
+    width: 100%;
+    padding: 55px 5%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: #fff9f3;
+    align-items: center;
+}
+
+.service-card {
+    text-align: center;
+    padding: 15px 25px;
+    border-right: 1px solid #d8b995;
+}
+
+.service-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    background: #f1e1cf;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+}
+
+.service-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* PORTFOLIO CATEGORIES */
+
+.categories {
+    width: 100%;
+    padding: 35px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.categories button {
+    padding: 14px 35px;
+    border: 1px solid #d8b995;
+    border-radius: 35px;
+    background: #fff9f1;
+    color: #382417;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.categories button:first-child,
+.categories button:hover {
+    background: #382417;
+    color: white;
+}
+
+/* PORTFOLIO GALLERY */
+
+.portfolio {
+    width: 100%;
+    padding: 20px 5% 55px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project {
+    width: 100%;
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    cursor: pointer;
+}
+
+.project img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+.project:hover img {
+    transform: scale(1.06);
+}
+
+.project h3,
+.project p {
+    position: absolute;
+    left: 22px;
+    color: white;
+    z-index: 2;
+}
+
+.project h3 {
+    bottom: 48px;
+    font-size: 27px;
+}
+
+.project p {
+    bottom: 18px;
+    font-size: 17px;
+}
+
+.project::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 45%;
+    background: linear-gradient(transparent, rgba(42,23,13,0.9));
+}
+/* Simple Professional Footer */
+
+.site-footer {
+    background-color: #382417;
+    color: #F5F0E8;
+    text-align: center;
+    padding: 38px 20px 18px;
+}
+
+.site-footer h2 {
+    font-size: 22px;
+    font-weight: normal;
+    letter-spacing: 3px;
+}
+
+.footer-subtitle {
+    color: #B69A72;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.footer-message {
+    color: #D4C8BA;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #6A5544;
+    margin-top: 28px;
+    padding-top: 15px;
+}
+
+.footer-bottom p {
+    color: #C8B9A6;
+    font-size: 11px;
+}

@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #F5F0E8;
+    color: #3B342D;
+    font-family: Georgia, serif;
+}
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+    border-bottom: 1px solid #D8C8B5;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+}
+
+.logo h2 {
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: #3B342D;
+}
+
+.logo p {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #B69A72;
+    margin-top: 5px;
+}
+
+/* Navigation Buttons */
+nav a {
+    color: #3B342D;
+    text-decoration: none;
+    margin: 0 5px;
+    padding: 10px 16px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #da7817;
+    color: #F5F0E8;
+}
+
+/* Active Home Button */
+nav a[href="index.html"] {
+    background-color: #B69A72;
+    color: #F5F0E8;
+}
+
+/* Contact Button */
+.contact {
+    background-color: #B69A72;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact:hover {
+    background-color: #da7817;
+    color: white;
+}
+
+/* Home Section */
+.home {
+    display: flex;
+    align-items: center;
+    min-height: 560px;
+    padding: 70px 5%;
+    overflow: hidden;
+
+    background-color: #F5F0E8;
+
+    background-image:
+        linear-gradient(
+            to right,
+            #F5F0E8 0%,
+            #F5F0E8 25%,
+            rgba(245, 240, 232, 0.85) 40%,
+            rgba(245, 240, 232, 0.25) 60%,
+            transparent 80%
+        ),
+        url("images/hero.jpg");
+
+    background-size: cover;
+    background-position: center right;
+    background-repeat: no-repeat;
+}
+
+/* Home Text */
+.text {
+    width: 50%;
+    position: relative;
+    z-index: 1;
+}
+
+/* Gold Decorative Line */
+.gold-line {
+    width: 70px;
+    height: 3px;
+    background-color: #B69A72;
+    margin-bottom: 25px;
+}
+
+/* Main Heading */
+.text h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.text h2 {
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+/* Description */
+.text p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #75685B;
+    margin-bottom: 30px;
+}
+
+/* Explore Button */
+.button {
+    display: inline-block;
+    background-color: #3B342D;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #B69A72;
+    color: white;
+}
+
+
+
+/* Simple Professional Footer */
+
+.site-footer {
+    background-color: #382417;
+    color: #F5F0E8;
+    text-align: center;
+    padding: 38px 20px 18px;
+}
+
+.site-footer h2 {
+    font-size: 22px;
+    font-weight: normal;
+    letter-spacing: 3px;
+}
+
+.footer-subtitle {
+    color: #B69A72;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.footer-message {
+    color: #D4C8BA;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #6A5544;
+    margin-top: 28px;
+    padding-top: 15px;
+}
+
+.footer-bottom p {
+    color: #C8B9A6;
+    font-size: 11px;
+}
